@@ -1,0 +1,9 @@
+{
+    "firstStartTime":  "2026-04-03T19:12:30.535Z",
+    "opusProMigrationComplete":  true,
+    "sonnet1m45MigrationComplete":  true,
+    "migrationVersion":  11,
+    "userID":  "b1de94c6f17761ca97ae34f7646c3d6908988f016b8d511ad62a706364551e50",
+    "changelogLastFetched":  1775243550698,
+    "teammateMode":  "in-process"
+}

@@ -1,0 +1,1 @@
+const bcrypt = require('bcryptjs'); console.log('admin: ' + bcrypt.hashSync('admin123', 10)); console.log('analyst: ' + bcrypt.hashSync('analyst123', 10)); console.log('viewer: ' + bcrypt.hashSync('viewer123', 10));
